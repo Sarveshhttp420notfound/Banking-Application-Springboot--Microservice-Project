@@ -1,8 +1,0 @@
-package com.barclays.offers.model;
-
-import lombok.Data;
-
-@Data
-public class EnrollmentRequest {
-
-}

@@ -1,5 +1,0 @@
-package com.barclays.offers.dao;
-
-public interface IOffersDao {
-
-}

@@ -1,7 +1,0 @@
-package com.barclays.offers.verify.svcClient;
-import org.springframework.stereotype.Component;
-
-@Component
-public class CardVerifyServiceClientImpl {
-
-}

@@ -1,5 +1,0 @@
-package com.barclays.offers.verify.svcClient;
-
-public interface ICardVerifyServiceClient {
-
-}
