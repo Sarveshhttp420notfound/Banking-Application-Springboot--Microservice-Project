@@ -1,0 +1,13 @@
+package com.barclays.enrollment.model;
+
+@Data
+public class EnrollmentRequest {
+	
+	private String cardNum;
+	private String typeOfCard;
+	private String nameOncard;
+
+	
+	
+	
+}

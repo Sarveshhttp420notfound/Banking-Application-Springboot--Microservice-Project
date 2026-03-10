@@ -1,0 +1,8 @@
+package com.barclays.offers.service;
+
+import org.springframework.stereotype.Service;
+
+@Service
+public interface IOffersService {
+
+}

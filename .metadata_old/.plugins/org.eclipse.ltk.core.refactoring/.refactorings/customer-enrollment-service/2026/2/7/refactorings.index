@@ -1,0 +1,11 @@
+1770534102127	Delete element
+1770534331701	Rename package 'com.barclays.offers.builder'
+1770534345311	Rename package 'com.barclays.offers.config'
+1770534360422	Rename package 'com.barclays.offers.controller'
+1770534383009	Rename package 'com.barclays.offers.dao'
+1770534473953	Delete element
+1770534493462	Rename package 'com.barclays.offers.model'
+1770534515533	Rename package 'com.barclays.offers.enrollment.exception'
+1770535794433	Rename package 'com.barclays.offers.service'
+1770535909637	Rename package 'com.barclays.offers.util'
+1770535933254	Rename package 'com.barclays.offers.validator'

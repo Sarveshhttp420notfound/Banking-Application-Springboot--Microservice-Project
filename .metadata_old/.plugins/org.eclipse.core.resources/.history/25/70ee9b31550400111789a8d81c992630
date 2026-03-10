@@ -1,0 +1,37 @@
+package com.barclays.offers.service;
+
+import org.springframework.beans.factory.annotation.Autowired;
+
+import org.springframework.stereotype.Component;
+
+import com.barclays.offers.builder.OffersRequestBuilder;
+import com.barclays.offers.builder.OffersResponseBuilder;
+import com.barclays.offers.dao.IOffersDao;
+import com.barclays.offers.enrollment.svcclient.IEnrollmentServiceClient;
+import com.barclays.offers.model.OffersRequest;
+import com.barclays.offers.model.OffersResponse;
+import com.barclays.offers.verify.svcClient.ICardVerifyServiceClient;
+import  com.barclays.offers.model.EnrollmentRequest;
+
+@Component
+public class OffersServiceImpl implements IOffersService {
+	
+	@Autowired 
+	IEnrollmentServiceClient enrollmentServiceClient;
+	@Autowired 
+	ICardVerifyServiceClient cardVerifyServiceClient;
+	@Autowired
+	IOffersDao offersDao;
+	@Autowired
+	OffersRequestBuilder offersRequestBuilder;
+     @Autowired
+     OffersResponseBuilder offersResponseBuilder;
+	@Override
+	public OffersResponse getOffers(OffersRequest offersRequest) {
+		// TODO Auto-generated method stub
+		EnrollmentRequest enrollmentRequest=new EnrollmentRequest();
+		
+		
+		return null;
+	}
+}

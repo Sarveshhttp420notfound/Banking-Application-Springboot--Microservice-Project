@@ -1,0 +1,5 @@
+package com.barclays.offers.service;
+
+public interface IOffersService {
+
+}

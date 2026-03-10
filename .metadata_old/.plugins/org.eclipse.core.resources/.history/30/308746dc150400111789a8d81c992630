@@ -1,0 +1,9 @@
+package com.barclays.offers.enrollment.svcclient;
+
+
+import org.springframework.stereotype.Component;
+
+@Component
+public class EnrollmentServiceClientImpl {
+
+}

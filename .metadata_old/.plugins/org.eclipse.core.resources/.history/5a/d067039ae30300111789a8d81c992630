@@ -1,0 +1,5 @@
+package com.barclays.offers.controller;
+
+public class OfferDetailsController {
+
+}

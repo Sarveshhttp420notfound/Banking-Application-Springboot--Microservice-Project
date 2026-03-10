@@ -1,0 +1,9 @@
+package com.barclays.offers.model;
+
+import java.util.List;
+
+public class OffersResponse {
+	
+	private List<OfferDetails> offers;
+
+}

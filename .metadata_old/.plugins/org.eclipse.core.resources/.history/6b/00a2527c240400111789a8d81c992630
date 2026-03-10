@@ -1,0 +1,13 @@
+package com.barclays.offers.service;
+
+import org.springframework.stereotype.Component;
+
+@Component
+public class OffersServiceImpl implements IOffersService {
+	
+	@Autowired 
+	IEnrollmentServiceClient enrollmentServiceClient;
+	@Autowired 
+	ICardVerifyServiceClient cardVerifyServiceClient
+
+}

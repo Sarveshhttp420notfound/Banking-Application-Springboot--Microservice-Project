@@ -1,0 +1,14 @@
+package com.barclays.offers.controller;
+
+import org.springframework.web.bind.annotation.ControllerAdvice;
+import org.springframework.web.bind.annotation.ExceptionHandler;
+import com.barclays.offers.enrollment.exception.OffersInvalidRequestDataException;
+
+@ControllerAdvice 
+public class OfferDetailsControllerAdvice {
+	@ExceptionHandler(value=OffersInvalidRequestDataException.class)
+	public OffersResponse handleRequestInvalidException(OffersInvalidRequestDataException exception) {
+		return null;
+	}
+
+}

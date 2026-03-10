@@ -1,0 +1,17 @@
+package com.barclays.offers.validator;
+import org.springframework.stereotype.Component;
+
+import com.barclays.offers.model.OffersRequest;
+import com.barclays.offers.enrollment.exception.OffersInvalidRequestDataException;
+
+@Component
+public class OfferDetailsValidator {
+
+	public void validateRequest(OffersRequest offersRequest) throws OffersInvalidRequestDataException {
+		if(offersRequest.getClientId()==null||" ".equals(offersRequest.getClientId())) {
+			throw new OffersInvalidRequestDataException("100","Client id invalid");
+		}
+		
+	}
+
+}

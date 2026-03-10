@@ -1,0 +1,28 @@
+package com.barclays.offers.controller;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RequestHeader;
+import org.springframework.web.bind.annotation.RequestMapping;
+
+import com.barclays.offers.model.OffersRequest;
+import com.barclays.offers.model.OffersResponse;
+import com.barclays.offers.service.IOffersService;
+import com.barclays.offers.validator.OfferDetailsValidator;
+
+@RestController
+@RequestMapping("/v1")
+public class OfferDetailsController {
+   @Autowired
+   OfferDetailsValidator offerDetailsValidator;
+   
+   @Autowired
+   IOffersService offersService;
+   
+   @GetMapping("/Offers/{cardNumber}")
+   OffersResponse getOffers(OffersRequest offerRequest,@RequestHeader(name= "clientId" required=false)String clientId,String channelid,
+		   String msgTs,String correlationId,String authToken) {
+	   return null;
+   }
+}

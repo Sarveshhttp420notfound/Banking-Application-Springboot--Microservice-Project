@@ -1,0 +1,18 @@
+package com.barclays.offers.enrollment.exception;
+
+public class OffersInvalidRequestDataException extends Exception {
+	
+	private String respCode;
+	private String respMsg;
+	
+	
+	
+	public OffersInvalidRequestDataException(String respCode, String respMsg) {
+		//super();
+		this.respCode = respCode;
+		this.respMsg = respMsg;
+	}
+	
+	
+
+}
